@@ -3,7 +3,7 @@
 <p align="center"><a href="https://anto-abraham.vercel.app"><img src="btn-portfolio.png" height="34" alt="Portfolio"></a> <a href="https://anto-abraham.vercel.app/linkedin"><img src="btn-linkedin.png" height="34" alt="LinkedIn"></a> <a href="https://anto-abraham.vercel.app/cv"><img src="btn-resume.png" height="34" alt="Resume (PDF)"></a> <a href="https://anto-abraham.vercel.app/notes"><img src="btn-notes.png" height="34" alt="Notes"></a> <a href="mailto:anto.abraham.aj@gmail.com"><img src="btn-email.png" height="34" alt="Email"></a> <a href="https://anto-abraham.vercel.app/sql"><img src="btn-sqlproofs.png" height="34" alt="Audit my SQL"></a></p>
 
 <table><tr>
-<td width="150" align="center" valign="top"><img src="https://anto-abraham.vercel.app/anto-face.webp" width="130" alt="Anto Abraham A J"></td>
+<td width="180" align="center" valign="middle"><img src="photo.png" width="170" alt="Anto Abraham A J"></td>
 <td valign="top">
 
 **Hi, I'm Anto.** An EEE undergraduate at Amrita Vishwa Vidyapeetham, Coimbatore, who takes business questions all the way to a decision: **SQL** to find the answer, **statistics** to test it, **Power BI** to show it, and a one-page memo to say what to do next.
