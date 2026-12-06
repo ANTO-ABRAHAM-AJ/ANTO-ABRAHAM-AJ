@@ -32,7 +32,7 @@ Looking for **Business Analyst · Product Analyst · Data Analyst** roles.
 
 </details>
 <details>
-<summary><b>ORGEE</b> · E-commerce growth — Five popular growth ideas tested; <b>3 of 5</b> rejected. The A/B test said do not ship (<b>p = 0.81</b>).</summary>
+<summary><b>ORGEE</b> · E-commerce growth — Five popular growth ideas tested; <b>3 of 5</b> rejected. Personalization lost to best-sellers offline and showed no A/B lift (<b>p = 0.81</b>), so it was not shipped.</summary>
 <br>
 <a href="https://anto-abraham.vercel.app/orgee"><img src="https://anto-abraham.vercel.app/og-orgee.jpg" width="100%" alt="ORGEE case study preview"></a>
 
@@ -46,7 +46,7 @@ Looking for **Business Analyst · Product Analyst · Data Analyst** roles.
 
 </details>
 <details>
-<summary><b>PULSE</b> · Mobility marketplace — <b>72%</b> of lost jobs came from partners in the wrong place. Moving them with OR-Tools cuts lost jobs <b>13%</b>.</summary>
+<summary><b>PULSE</b> · Mobility marketplace — <b>72%</b> of lost jobs came from partners in the wrong place. Moving them with OR-Tools cuts lost jobs <b>13%</b> in simulation.</summary>
 <br>
 <a href="https://anto-abraham.vercel.app/pulse"><img src="https://anto-abraham.vercel.app/og-pulse.jpg" width="100%" alt="PULSE case study preview"></a>
 
@@ -55,7 +55,7 @@ Looking for **Business Analyst · Product Analyst · Data Analyst** roles.
 | **Question** | Why do rides and food orders go unserved when partners are available? |
 | **Data** | Simulated Bengaluru: 24 real ward zones, 850 partners, 1.1M rides and food orders over 16 weeks |
 | **What I did** | Marketplace Pressure Index; lost jobs classified by cause; week-ahead forecast (31% lower error); OR-Tools repositioning replayed on the same customers |
-| **Decision** | Reposition every day at no measurable cost; keep partner bonuses (₹43–55 per recovered job) for surge days only. |
+| **Decision** | Reposition every day at no measurable cost; keep partner bonuses (₹43–55 per extra job) for surge days only. |
 | **Open** | [Case study](https://anto-abraham.vercel.app/pulse) · [3-min note](https://anto-abraham.vercel.app/notes-move-before-you-pay) · [Code](https://github.com/ANTO-ABRAHAM-AJ/PULSE---Predictive-Urban-Logistics-Supply-Exchange) |
 
 </details>
@@ -71,6 +71,6 @@ Short write-ups on the decision behind each project, about 3 minutes each:
 - ["Hire more partners" sounded obvious](https://anto-abraham.vercel.app/notes-move-before-you-pay) · PULSE
 
 ## How I work
-**Ask. Measure. Decide.** Every project starts with a business question and ends with a recommendation, and every dashboard figure is reconciled back to SQL. [Audit any number on my portfolio →](https://anto-abraham.vercel.app/sql)
+**Ask. Measure. Decide.** Every project starts with a business question and ends with a recommendation, and key dashboard figures are reconciled back to SQL. [Audit the key numbers on my portfolio →](https://anto-abraham.vercel.app/sql)
 
 <p align="center"><a href="https://anto-abraham.vercel.app"><b>▶ Take the 60-second tour on my portfolio</b></a></p>
