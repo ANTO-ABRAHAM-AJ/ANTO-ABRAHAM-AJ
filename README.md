@@ -55,7 +55,7 @@ Looking for **Business Analyst · Product Analyst · Data Analyst** roles.
 | **Question** | Why do rides and food orders go unserved when partners are available? |
 | **Data** | Simulated Bengaluru: 24 real ward zones, 850 partners, 1.1M rides and food orders over 16 weeks |
 | **What I did** | Marketplace Pressure Index; lost jobs classified by cause; week-ahead forecast (31% lower error); OR-Tools repositioning replayed on the same customers |
-| **Decision** | Reposition every day at no measurable cost; keep partner bonuses (₹43–55 per extra job) for surge days only. |
+| **Decision** | Reposition every day with no measurable change in contribution; keep partner bonuses (₹43–55 per extra job) for surge days only. |
 | **Open** | [Case study](https://anto-abraham.vercel.app/pulse) · [3-min note](https://anto-abraham.vercel.app/notes-move-before-you-pay) · [Code](https://github.com/ANTO-ABRAHAM-AJ/PULSE---Predictive-Urban-Logistics-Supply-Exchange) |
 
 </details>
