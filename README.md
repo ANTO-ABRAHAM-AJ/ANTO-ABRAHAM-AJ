@@ -10,7 +10,7 @@
 
 Looking for **Business Analyst · Product Analyst · Data Analyst** roles.
 
-**Now:** finishing my certifications · practicing analyst interviews · practicing Agile and Jira hands-on
+**Now:** [13 certificates earned](https://anto-abraham.vercel.app/resume.html#certs) · practicing analyst interviews · running my portfolio work in Jira sprints
 
 </td></tr></table>
 
