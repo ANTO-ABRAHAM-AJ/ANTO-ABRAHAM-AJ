@@ -63,6 +63,9 @@ Looking for **Business Analyst · Product Analyst · Data Analyst** roles.
 ## Toolkit, with proof
 <img src="toolkit.png" width="100%" alt="Toolkit: SQL Server, Python and Power BI in all three projects; machine learning in EFPIP and PULSE; statistics and A/B testing in ORGEE; OR-Tools in PULSE.">
 
+## Business analysis, in practice
+PULSE run the way a BA would run it: stakeholders, six functional requirements, user stories with acceptance criteria, a traceability map, a full [Business Requirements Document (PDF)](https://anto-abraham.vercel.app/PULSE_BRD.pdf), and the backlog in Jira. [See the BA toolkit →](https://anto-abraham.vercel.app/ba)
+
 ## Notes
 Short write-ups on the decision behind each project, about 3 minutes each:
 
@@ -73,4 +76,4 @@ Short write-ups on the decision behind each project, about 3 minutes each:
 ## How I work
 **Ask. Measure. Decide.** Every project starts with a business question and ends with a recommendation, and key dashboard figures are reconciled back to SQL. [Audit the key numbers on my portfolio →](https://anto-abraham.vercel.app/sql)
 
-<p align="center"><a href="https://anto-abraham.vercel.app"><b>▶ Take the 60-second tour on my portfolio</b></a></p>
+<p align="center"><a href="https://anto-abraham.vercel.app"><b>▶ Open my portfolio</b></a> · <a href="https://anto-abraham.vercel.app/story"><b>Read my story</b></a></p>
