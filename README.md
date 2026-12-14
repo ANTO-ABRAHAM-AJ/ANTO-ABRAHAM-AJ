@@ -28,7 +28,7 @@ Looking for **Business Analyst · Product Analyst · Data Analyst** roles.
 | **Data** | PaySim: 6.36M simulated payments, loaded into a SQL Server star schema |
 | **What I did** | Fraud KPIs in T-SQL; Logistic Regression, Random Forest and XGBoost; SHAP to explain them; it pointed to four balance features, and checking them showed a simulator artifact (leakage) |
 | **Decision** | Reported 84.97% recall and 78.47% precision instead of the leaky 99%. Monitor TRANSFER and CASH_OUT now; pilot model scoring next. |
-| **Open** | [Case study](https://anto-abraham.vercel.app/efpip) · [3-min note](https://anto-abraham.vercel.app/notes-85-percent) · [Code](https://github.com/ANTO-ABRAHAM-AJ/Enterprise_FinTech_Payment_Intelligence_Platform) |
+| **Open** | [Case study](https://anto-abraham.vercel.app/efpip) · [Live app](https://efpip-fraud-risk.streamlit.app/) · [3-min note](https://anto-abraham.vercel.app/notes-85-percent) · [Code](https://github.com/ANTO-ABRAHAM-AJ/Enterprise_FinTech_Payment_Intelligence_Platform) |
 
 </details>
 <details>
