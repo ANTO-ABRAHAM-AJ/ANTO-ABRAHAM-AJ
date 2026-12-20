@@ -32,7 +32,7 @@ Looking for **Business Analyst · Product Analyst · Data Analyst** roles.
 
 </details>
 <details>
-<summary><b>ORGEE</b> · E-commerce growth — Five popular growth ideas tested; <b>3 of 5</b> rejected. Personalization lost to best-sellers offline and showed no A/B lift (<b>p = 0.81</b>), so it was not shipped.</summary>
+<summary><b>ORGEE</b> · E-commerce growth — Five popular growth ideas tested; <b>3 of 5</b> rejected. Personalization lost to best-sellers offline and showed no A/B lift (<b>p = 0.81</b>), so it was not shipped. On real orders, a broken delivery promise costs <b>1.25 stars</b> at the same wait.</summary>
 <br>
 <a href="https://anto-abraham.vercel.app/orgee"><img src="https://anto-abraham.vercel.app/og-orgee.jpg" width="100%" alt="ORGEE case study preview"></a>
 
@@ -40,8 +40,8 @@ Looking for **Business Analyst · Product Analyst · Data Analyst** roles.
 |---|---|
 | **Question** | Which of five popular growth ideas deserve funding? |
 | **Data** | 99,441 real Olist orders plus a labeled synthetic layer: 500K sessions, about 3M events, one A/B test |
-| **What I did** | 16-table star schema with 28/28 validation checks; funnel, RFM and cohort analysis; SRM check and a z-test written in T-SQL |
-| **Decision** | Personalization not shipped. The money is in the product page (62.76% drop to cart) and the first month after purchase. |
+| **What I did** | 16-table star schema with 28/28 validation checks; funnel, RFM and cohort analysis; SRM check and a z-test written in T-SQL; a natural experiment on 95,824 real orders comparing the same wait with and without a broken delivery promise |
+| **Decision** | Personalization not shipped. Protect delivery promises with a storm-week buffer (broken promises 7.61% → 5.29% on 2018 orders) and fix the first month after purchase; check the product page (62.76% drop to cart in synthetic sessions) on real traffic. |
 | **Open** | [Case study](https://anto-abraham.vercel.app/orgee) · [3-min note](https://anto-abraham.vercel.app/notes-a-no-is-a-deliverable) · [Code](https://github.com/ANTO-ABRAHAM-AJ/Omnichannel-Retail-Growth-Experimentation-Engine-ORGEE) |
 
 </details>
