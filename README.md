@@ -1,79 +1,129 @@
-<p align="center"><a href="https://anto-abraham.vercel.app"><img src="banner.png" width="100%" alt="Anto Abraham A J · Business Analyst · I don't trust a number until I've checked it."></a></p>
+<p align="center"><a href="https://anto-abraham.vercel.app"><img src="hero-sql.svg" width="100%" alt="A SQL query types itself: SELECT project, question, decision FROM anto.portfolio WHERE evidence = 'checked'. It runs and returns three rows: EFPIP 85% recall, ORGEE 3 of 5 ideas rejected, PULSE −13% lost jobs."></a></p>
 
-<p align="center"><a href="https://anto-abraham.vercel.app"><img src="btn-portfolio.png" height="34" alt="Portfolio"></a> <a href="https://anto-abraham.vercel.app/linkedin"><img src="btn-linkedin.png" height="34" alt="LinkedIn"></a> <a href="https://anto-abraham.vercel.app/cv"><img src="btn-resume.png" height="34" alt="Resume (PDF)"></a> <a href="https://anto-abraham.vercel.app/notes"><img src="btn-notes.png" height="34" alt="Notes"></a> <a href="mailto:anto.abraham.aj@gmail.com"><img src="btn-email.png" height="34" alt="Email"></a> <a href="https://anto-abraham.vercel.app/sql"><img src="btn-sqlproofs.png" height="34" alt="Audit my SQL"></a></p>
+<p align="center">
+<a href="https://anto-abraham.vercel.app"><img src="b-portfolio.svg" height="30" alt="Portfolio"></a>
+<a href="https://anto-abraham.vercel.app/linkedin"><img src="b-linkedin.svg" height="30" alt="LinkedIn"></a>
+<a href="https://anto-abraham.vercel.app/cv"><img src="b-resume.svg" height="30" alt="Resume (PDF)"></a>
+<a href="mailto:anto.abraham.aj@gmail.com"><img src="b-email.svg" height="30" alt="Email"></a>
+</p>
 
-<table><tr>
-<td width="180" align="center" valign="middle"><img src="anto-photo.png" width="170" alt="Anto Abraham A J"></td>
-<td valign="top">
+<img src="divider.svg" width="100%" alt="">
 
-**Hi, I'm Anto.** An EEE undergraduate at Amrita Vishwa Vidyapeetham, Coimbatore, who takes business questions all the way to a decision: **SQL** to find the answer, **statistics** to test it, **Power BI** to show it, and a one-page memo to say what to do next.
+## `01` — About me
 
-Looking for **Business Analyst · Product Analyst · Data Analyst** roles.
+<table><tr><td width="58%" valign="middle">
 
-**Certified:** [SQL (Advanced) on HackerRank and 14 more](https://anto-abraham.vercel.app/resume.html#certs) · projects run in Jira sprints
+Hey, I'm **Anto Abraham A J**, an EEE undergraduate at **Amrita Vishwa Vidyapeetham, Coimbatore**, moving into **Business, Product and Data Analyst** work. I like questions that end in a decision: find the answer in **SQL**, test it with **statistics**, show it in **Power BI**, and write down what to do next.
 
-</td></tr></table>
+- 🔎 Three end-to-end projects in **FinTech, e-commerce and mobility**
+- 🧪 I check the data first: **52/52 SQL checks** across **11.4M rows**, and one result that was too good to be true, caught and fixed
+- 📜 **15 certificates**, including **SQL (Advanced)** on HackerRank
+- 🗂️ BA practice: a full BRD, user stories with acceptance criteria, and a Jira backlog
+- 🎯 Open to **Business Analyst · Product Analyst · Data Analyst** roles, full-time or internship
 
-## Three projects, three industries
-<sub>Click a project to open it.</sub>
+</td><td width="42%" align="center" valign="middle"><img src="analyst.svg" width="100%" alt="An analyst at a desk; the screen shows growing bars, a trend line and 52/52 checks passing."></td></tr></table>
 
-<details>
-<summary><b>EFPIP</b> · FinTech fraud — The existing rule caught <b>16 of 8,213</b> frauds. My model catches <b>85%</b>, the honest number after I found a leak.</summary>
-<br>
-<a href="https://anto-abraham.vercel.app/efpip"><img src="https://anto-abraham.vercel.app/og-efpip.jpg" width="100%" alt="EFPIP case study preview"></a>
+## `02` — Tech stack
 
-| | |
-|---|---|
-| **Question** | Where does fraud hide in 6.36M payments, and why does the existing rule miss it? |
-| **Data** | PaySim: 6.36M simulated payments, loaded into a SQL Server star schema |
-| **What I did** | Fraud KPIs in T-SQL; Logistic Regression, Random Forest and XGBoost; SHAP to explain them; it pointed to four balance features, and checking them showed a simulator artifact (leakage) |
-| **Decision** | Reported 84.97% recall and 78.47% precision instead of the leaky 99%. Monitor TRANSFER and CASH_OUT now; pilot model scoring next. |
-| **Open** | [Case study](https://anto-abraham.vercel.app/efpip) · [Live app](https://efpip-fraud-risk.streamlit.app/) · [3-min note](https://anto-abraham.vercel.app/notes-85-percent) · [Code](https://github.com/ANTO-ABRAHAM-AJ/Enterprise_FinTech_Payment_Intelligence_Platform) |
+<picture><source media="(prefers-color-scheme: dark)" srcset="stack-dark.svg"><img src="stack-light.svg" width="100%" alt="Query and data: SQL Server, T-SQL, CTEs and window functions, star schema, SSMS. Analysis and stats: Python, pandas, scikit-learn, A/B testing, hypothesis tests, forecasting. Show it: Power BI, DAX, Tableau, Excel, Streamlit. Decide and deliver: BRD, user stories, Jira, Git, OR-Tools, SHAP."></picture>
 
-</details>
-<details>
-<summary><b>ORGEE</b> · E-commerce growth — Five popular growth ideas tested; <b>3 of 5</b> rejected. Personalization lost to best-sellers offline and showed no A/B lift (<b>p = 0.81</b>), so it was not shipped. On real orders, a broken delivery promise is rated <b>1.25 stars</b> lower at the same wait.</summary>
-<br>
-<a href="https://anto-abraham.vercel.app/orgee"><img src="https://anto-abraham.vercel.app/og-orgee.jpg" width="100%" alt="ORGEE case study preview"></a>
+## `03` — How I work
 
-| | |
-|---|---|
-| **Question** | Which of five popular growth ideas deserve funding? |
-| **Data** | 99,441 real Olist orders plus a labeled synthetic layer: 500K sessions, about 3M events, one A/B test |
-| **What I did** | 16-table star schema with 28/28 validation checks; funnel, RFM and cohort analysis; SRM check and a z-test written in T-SQL; a natural experiment on 95,824 real orders comparing the same wait with and without a broken delivery promise |
-| **Decision** | Personalization not shipped. Protect delivery promises with a storm-week buffer (broken promises 7.61% → 5.29% on 2018 orders) and fix the first month after purchase; check the product page (62.76% drop to cart in synthetic sessions) on real traffic. |
-| **Open** | [Case study](https://anto-abraham.vercel.app/orgee) · [3-min note](https://anto-abraham.vercel.app/notes-a-no-is-a-deliverable) · [Code](https://github.com/ANTO-ABRAHAM-AJ/Omnichannel-Retail-Growth-Experimentation-Engine-ORGEE) |
+<img src="how.svg" width="100%" alt="Ask the business question, query it in SQL, check it (52/52 checks, A/B tests, leakage), decide on one page.">
 
-</details>
-<details>
-<summary><b>PULSE</b> · Mobility marketplace — <b>72%</b> of lost jobs came from partners in the wrong place. Moving them with OR-Tools cuts lost jobs <b>13%</b> in simulation.</summary>
-<br>
-<a href="https://anto-abraham.vercel.app/pulse"><img src="https://anto-abraham.vercel.app/og-pulse.jpg" width="100%" alt="PULSE case study preview"></a>
+## `04` — Featured projects
 
-| | |
-|---|---|
-| **Question** | Why do rides and food orders go unserved when partners are available? |
-| **Data** | Simulated Bengaluru: 24 real ward zones, 850 partners, 1.1M rides and food orders over 16 weeks |
-| **What I did** | Marketplace Pressure Index; lost jobs classified by cause; week-ahead forecast (31% lower error); OR-Tools repositioning replayed on the same customers |
-| **Decision** | Reposition every day with no measurable change in contribution; keep partner bonuses (₹43–55 per extra job) for surge days only. |
-| **Open** | [Case study](https://anto-abraham.vercel.app/pulse) · [3-min note](https://anto-abraham.vercel.app/notes-move-before-you-pay) · [Code](https://github.com/ANTO-ABRAHAM-AJ/PULSE---Predictive-Urban-Logistics-Supply-Exchange) |
+<table>
+<tr>
+<td width="33%" valign="top">
 
-</details>
+<a href="https://github.com/ANTO-ABRAHAM-AJ/Enterprise_FinTech_Payment_Intelligence_Platform"><img src="p-efpip.svg" width="100%" alt="Existing rule 16 of 8,213 vs model 85% recall after the leakage check"></a>
 
-## Toolkit, with proof
-<img src="toolkit.png" width="100%" alt="Toolkit: SQL Server, Python and Power BI in all three projects; machine learning in EFPIP and PULSE; statistics and A/B testing in ORGEE; OR-Tools in PULSE.">
+### 💳 EFPIP
+**FinTech · payment fraud**
 
-## Business analysis, in practice
-PULSE run the way a BA would run it: stakeholders, six functional requirements, user stories with acceptance criteria, a traceability map, a full [Business Requirements Document (PDF)](https://anto-abraham.vercel.app/PULSE_BRD.pdf), and the backlog in Jira. [See the BA toolkit →](https://anto-abraham.vercel.app/ba)
+The existing rule caught **16 of 8,213** frauds. Can a model do better, and can we trust it?
 
-## Notes
-Short write-ups on the decision behind each project, about 3 minutes each:
+- 6.36M simulated payments in a SQL Server star schema
+- Random Forest, XGBoost, SHAP
+- Found a leak: reported **85% recall**, not the 99%
 
-- [The number I'm proudest of is the lower one](https://anto-abraham.vercel.app/notes-85-percent) · EFPIP
-- [A "no" is still a deliverable](https://anto-abraham.vercel.app/notes-a-no-is-a-deliverable) · ORGEE
-- ["Hire more partners" sounded obvious](https://anto-abraham.vercel.app/notes-move-before-you-pay) · PULSE
+**Tech:** T-SQL · Python · Power BI · Streamlit
 
-## How I work
-**Ask. Measure. Decide.** Every project starts with a business question and ends with a recommendation, and key dashboard figures are reconciled back to SQL. [Audit the key numbers on my portfolio →](https://anto-abraham.vercel.app/sql)
+[Explore repository →](https://github.com/ANTO-ABRAHAM-AJ/Enterprise_FinTech_Payment_Intelligence_Platform) · [Live app →](https://efpip-fraud-risk.streamlit.app/)
 
-<p align="center"><a href="https://anto-abraham.vercel.app"><b>▶ Open my portfolio</b></a> · <a href="https://anto-abraham.vercel.app/story"><b>Read my story</b></a></p>
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/ANTO-ABRAHAM-AJ/Omnichannel-Retail-Growth-Experimentation-Engine-ORGEE"><img src="p-orgee.svg" width="100%" alt="Five ideas tested: three rejected, two held up"></a>
+
+### 🛒 ORGEE
+**E-commerce · growth**
+
+Five popular growth ideas. Which ones does the data actually support?
+
+- 99,441 real Olist orders, 16-table warehouse
+- A/B test written in T-SQL: **do not ship** (p = 0.81)
+- Broken delivery promises rated **1.25★ lower**
+
+**Tech:** T-SQL · Python · Power BI · Excel
+
+[Explore repository →](https://github.com/ANTO-ABRAHAM-AJ/Omnichannel-Retail-Growth-Experimentation-Engine-ORGEE)
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/ANTO-ABRAHAM-AJ/PULSE---Predictive-Urban-Logistics-Supply-Exchange"><img src="p-pulse.svg" width="100%" alt="Zones with lost jobs turn green after repositioning; 72% wrong place, −13% lost jobs"></a>
+
+### 🛵 PULSE
+**Mobility · marketplace**
+
+Why do rides and food orders go unserved when partners are available?
+
+- Simulated Bengaluru: 24 zones, 850 partners
+- **72%** of lost jobs: partners in the wrong place
+- OR-Tools repositioning: **−13%** lost jobs
+
+**Tech:** T-SQL · Python · OR-Tools · Power BI · Jira
+
+[Explore repository →](https://github.com/ANTO-ABRAHAM-AJ/PULSE---Predictive-Urban-Logistics-Supply-Exchange)
+
+</td>
+</tr>
+</table>
+
+<p align="center"><a href="https://anto-abraham.vercel.app"><img src="b-portfolio.svg" height="30" alt="See all case studies on my portfolio"></a></p>
+
+## `05` — In numbers
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="kpi-dark.svg"><img src="kpi-light.svg" width="100%" alt="3 projects across 3 industries; 11.4M rows checked in SQL; 52/52 data checks passed with 1 too-good result caught; 15 certificates."></picture>
+
+## `06` — Certifications
+
+| Certificate | Issuer | Date |
+|---|---|---|
+| **SQL (Advanced)** · [verify](https://www.hackerrank.com/certificates/46a2f4e1602c) | HackerRank | Dec 2026 |
+| AI-Powered Business Analyst Masters Program, with distinction | Simplilearn | Oct 2026 |
+| Machine Learning Algorithms with Python in Business Analytics | University of Illinois · Coursera | Oct 2026 |
+| Business Metrics for Data-Driven Companies | Duke University · Coursera | Oct 2026 |
+| Business Analytics for Decision Making | University of Colorado Boulder · Coursera | Oct 2026 |
+| Agile with Atlassian Jira | Atlassian · Coursera | Dec 2026 |
+| Tableau Desktop Specialist Certification Training | Simplilearn | Dec 2025 |
+
+<sub>Plus 8 more, each with a PDF and a verification ID: [all 15 certificates →](https://anto-abraham.vercel.app/resume.html#certs)</sub>
+
+## `07` — Experience
+
+| Role | Organization | When |
+|---|---|---|
+| Operations & Data Intern | Taark Electric Vehicles & Equipments Pvt. Ltd., Coimbatore | Jun 2026 |
+
+<sub>Kept assembly records accurate with daily Excel validation, and was the daily coordination point for four departments.</sub>
+
+## `08` — Writing
+
+- [The number I'm proudest of is the lower one](https://anto-abraham.vercel.app/notes-85-percent) · EFPIP · 3 min
+- [A "no" is still a deliverable](https://anto-abraham.vercel.app/notes-a-no-is-a-deliverable) · ORGEE · 3 min
+- ["Hire more partners" sounded obvious](https://anto-abraham.vercel.app/notes-move-before-you-pay) · PULSE · 3 min
+
+<p align="center"><a href="https://anto-abraham.vercel.app"><img src="footer.svg" width="100%" alt="Thanks for stopping by · anto-abraham.vercel.app"></a></p>
