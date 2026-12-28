@@ -32,7 +32,7 @@ Looking for **Business Analyst · Product Analyst · Data Analyst** roles.
 
 </details>
 <details>
-<summary><b>ORGEE</b> · E-commerce growth — Five popular growth ideas tested; <b>3 of 5</b> rejected. Personalization lost to best-sellers offline and showed no A/B lift (<b>p = 0.81</b>), so it was not shipped. On real orders, a broken delivery promise costs <b>1.25 stars</b> at the same wait.</summary>
+<summary><b>ORGEE</b> · E-commerce growth — Five popular growth ideas tested; <b>3 of 5</b> rejected. Personalization lost to best-sellers offline and showed no A/B lift (<b>p = 0.81</b>), so it was not shipped. On real orders, a broken delivery promise is rated <b>1.25 stars</b> lower at the same wait.</summary>
 <br>
 <a href="https://anto-abraham.vercel.app/orgee"><img src="https://anto-abraham.vercel.app/og-orgee.jpg" width="100%" alt="ORGEE case study preview"></a>
 
