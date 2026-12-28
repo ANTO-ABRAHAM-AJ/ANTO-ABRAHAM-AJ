@@ -104,7 +104,7 @@ Why do rides and food orders go unserved when partners are available?
 
 ## `07` — Journey
 
-<img src="journey.svg" width="100%" alt="2026 timeline: internship in June, EFPIP July to August, ORGEE August to September, PULSE October to November, portfolio live 28 November, SQL (Advanced) certificate in December.">
+<img src="journey-path.svg" width="100%" alt="My path: chose EEE at Amrita in 2023 for electric vehicles; a turning point in 2025; learned SQL, Python, statistics and Power BI from zero in 2025–26; internship at Taark EV in June 2026; three projects July to November 2026; portfolio and SQL (Advanced) in November–December 2026; analyst roles from 2027.">
 
 ## `08` — Certifications
 
