@@ -94,11 +94,19 @@ Why do rides and food orders go unserved when partners are available?
 
 <p align="center"><a href="https://anto-abraham.vercel.app"><img src="b-portfolio.svg" height="30" alt="See all case studies on my portfolio"></a></p>
 
-## `05` — In numbers
+## `05` — Spotlight
+
+<img src="spotlight.svg" width="100%" alt="A gauge needle drops from 99.5% recall (too good to be true) to 85%: the number I reported after finding four leaking features.">
+
+## `06` — In numbers
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="kpi-dark.svg"><img src="kpi-light.svg" width="100%" alt="3 projects across 3 industries; 11.4M rows checked in SQL; 52/52 data checks passed with 1 too-good result caught; 15 certificates."></picture>
 
-## `06` — Certifications
+## `07` — Journey
+
+<img src="journey.svg" width="100%" alt="2026 timeline: internship in June, EFPIP July to August, ORGEE August to September, PULSE October to November, portfolio live 28 November, SQL (Advanced) certificate in December.">
+
+## `08` — Certifications
 
 | Certificate | Issuer | Date |
 |---|---|---|
@@ -112,7 +120,7 @@ Why do rides and food orders go unserved when partners are available?
 
 <sub>Plus 8 more, each with a PDF and a verification ID: [all 15 certificates →](https://anto-abraham.vercel.app/resume.html#certs)</sub>
 
-## `07` — Experience
+## `09` — Experience
 
 | Role | Organization | When |
 |---|---|---|
@@ -120,10 +128,33 @@ Why do rides and food orders go unserved when partners are available?
 
 <sub>Kept assembly records accurate with daily Excel validation, and was the daily coordination point for four departments.</sub>
 
-## `08` — Writing
+## `10` — Writing
 
 - [The number I'm proudest of is the lower one](https://anto-abraham.vercel.app/notes-85-percent) · EFPIP · 3 min
 - [A "no" is still a deliverable](https://anto-abraham.vercel.app/notes-a-no-is-a-deliverable) · ORGEE · 3 min
 - ["Hire more partners" sounded obvious](https://anto-abraham.vercel.app/notes-move-before-you-pay) · PULSE · 3 min
+
+## `11` — Ask me about
+
+<details>
+<summary><b>Why did you report 85% recall when your model scored 99.5%?</b></summary>
+<br>
+
+Because 99.5% was too good to be true. SHAP showed the model leaning on four balance features that carry a quirk of the PaySim simulator and give the answer away. A real fraud team would not have that signal, so I removed them. The model then caught 85% of frauds at 78% precision. That is the number that would hold up on real payments, so that is the one I reported. [Read the note →](https://anto-abraham.vercel.app/notes-85-percent)
+</details>
+
+<details>
+<summary><b>Why didn't you ship personalization in ORGEE?</b></summary>
+<br>
+
+The evidence said no twice. Offline, personalized recommendations hit 0.07% against 1.07% for a simple best-seller list. In the A/B test, treatment converted at 2.06% and control at 2.16%, with p = 0.81: no sign of lift. Shipping it would have cost effort for no proven gain, so the decision was "do not ship", with the reason written down. [Read the note →](https://anto-abraham.vercel.app/notes-a-no-is-a-deliverable)
+</details>
+
+<details>
+<summary><b>Why move partners instead of paying them more in PULSE?</b></summary>
+<br>
+
+72% of lost jobs happened while partners were available somewhere in the city, just in the wrong place. Repositioning them with OR-Tools cut lost jobs by 13% with no measurable change in contribution (about 24% with a service-first setting), in simulation. Bonuses cost ₹43–55 per extra job, so I kept them for surge days only. [Read the note →](https://anto-abraham.vercel.app/notes-move-before-you-pay)
+</details>
 
 <p align="center"><a href="https://anto-abraham.vercel.app"><img src="footer.svg" width="100%" alt="Thanks for stopping by · anto-abraham.vercel.app"></a></p>
