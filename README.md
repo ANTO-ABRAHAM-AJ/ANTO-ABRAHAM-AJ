@@ -10,7 +10,7 @@
 
 Looking for **Business Analyst · Product Analyst · Data Analyst** roles.
 
-**Now:** [13 certificates earned](https://anto-abraham.vercel.app/resume.html#certs) · practicing analyst interviews · running my portfolio work in Jira sprints
+**Certified:** [SQL (Advanced) on HackerRank and 14 more](https://anto-abraham.vercel.app/resume.html#certs) · projects run in Jira sprints
 
 </td></tr></table>
 
