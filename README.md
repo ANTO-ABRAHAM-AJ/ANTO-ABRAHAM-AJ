@@ -96,7 +96,7 @@ Why do rides and food orders go unserved when partners are available?
 
 ## `05` — Spotlight
 
-<img src="spotlight.svg" width="100%" alt="A gauge needle drops from 99.5% recall (too good to be true) to 85%: the number I reported after finding four leaking features.">
+<img src="spotlight-gauge.svg" width="100%" alt="A gauge needle drops from 99.5% recall (too good to be true) to 85%: the number I reported after finding four leaking features.">
 
 ## `06` — In numbers
 
