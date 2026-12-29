@@ -140,7 +140,7 @@ Why do rides and food orders go unserved when partners are available?
 <summary><b>Why did you report 85% recall when your model scored 99.5%?</b></summary>
 <br>
 
-Because 99.5% was too good to be true. SHAP showed the model leaning on four balance features that carry a quirk of the PaySim simulator and give the answer away. A real fraud team would not have that signal, so I removed them. The model then caught 85% of frauds at 78% precision. That is the number that would hold up on real payments, so that is the one I reported. [Read the note →](https://anto-abraham.vercel.app/notes-85-percent)
+Because the initial 99.5% recall warranted investigation. SHAP showed the model leaning on four balance features that carry a quirk of the PaySim simulator and give the answer away. A real fraud team would not have that signal, so I removed them. The model then caught 85% of frauds at 78% precision. That is the number that would hold up on real payments, so that is the one I reported. [Read the note →](https://anto-abraham.vercel.app/notes-85-percent)
 </details>
 
 <details>
