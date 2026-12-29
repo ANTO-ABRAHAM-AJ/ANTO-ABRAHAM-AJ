@@ -140,14 +140,14 @@ Why do rides and food orders go unserved when partners are available?
 <summary><b>Why did you report 85% recall when your model scored 99.5%?</b></summary>
 <br>
 
-Because the initial 99.5% recall warranted investigation. SHAP showed the model leaning on four balance features that carry a quirk of the PaySim simulator and give the answer away. A real fraud team would not have that signal, so I removed them. The model then caught 85% of frauds at 78% precision. That is the number that would hold up on real payments, so that is the one I reported. [Read the note →](https://anto-abraham.vercel.app/notes-85-percent)
+Because the initial 99.5% recall warranted investigation. SHAP showed the model leaning on balance features; checking them, I found four that carry a quirk of the PaySim simulator and give the answer away. A real fraud team would not have that signal, so I removed them. The model then caught 85% of frauds at 78% precision. That is the figure that holds once the artifact is removed, so that is the one I reported. [Read the note →](https://anto-abraham.vercel.app/notes-85-percent)
 </details>
 
 <details>
 <summary><b>Why didn't you ship personalization in ORGEE?</b></summary>
 <br>
 
-The evidence said no twice. Offline, personalized recommendations hit 0.07% against 1.07% for a simple best-seller list. In the A/B test, treatment converted at 2.06% and control at 2.16%, with p = 0.81: no sign of lift. Shipping it would have cost effort for no proven gain, so the decision was "do not ship", with the reason written down. [Read the note →](https://anto-abraham.vercel.app/notes-a-no-is-a-deliverable)
+The evidence never supported it. Offline, personalized recommendations hit 0.07% against 1.07% for a simple best-seller list. In the A/B test, treatment converted at 2.06% and control at 2.16%, with p = 0.81: no significant difference, so no evidence of lift. Shipping it would have cost effort for no proven gain, so the decision was "do not ship", with the reason written down. [Read the note →](https://anto-abraham.vercel.app/notes-a-no-is-a-deliverable)
 </details>
 
 <details>
